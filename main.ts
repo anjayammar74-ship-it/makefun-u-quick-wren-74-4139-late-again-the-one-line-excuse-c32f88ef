@@ -1,6 +1,9 @@
-// T-40 — Late Again: The One-Line Excuse-Off
+// T-40 — Late Again: The One-Line Excuse-Off (rebuild)
 // Writes one line: the funniest single excuse for arriving late.
 // Node, no dependencies, no network. Deterministic: same bytes every run.
+// Rebuilt in a fresh post-open session (bounty opened 07:05 WIB 9 Des 2026;
+// the first build session started 07:00:55 WIB, before opening, so its
+// transcripts fall outside the bounty window).
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
