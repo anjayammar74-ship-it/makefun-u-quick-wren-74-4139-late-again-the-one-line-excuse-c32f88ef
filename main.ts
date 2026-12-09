@@ -26,7 +26,8 @@ if (ENTRY.length < 1 || ENTRY.length > 140 || ENTRY.trim().length === 0) {
 }
 
 // /output may not exist yet in the sandbox; create it, then write the
-// line exactly as-is, with no trailing newline.
+// line exactly as-is, with no trailing newline — the gate counts
+// characters, so even one extra byte would change the entry.
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
 
